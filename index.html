@@ -1,0 +1,196 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<meta name="description" content="Weatherly provides live weather updates and five-day forecasts for cities worldwide.">
+
+<meta name="theme-color" content="#f3f7fc">
+
+<title>Weatherly | Smart Weather Dashboard</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- JavaScript -->
+<script src="script.js" defer></script>
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="dashboard">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="brand">
+
+            <div class="brand-logo">☀</div>
+
+            <div class="brand-content">
+                <h1>Weatherly</h1>
+                <p>Your daily weather companion</p>
+            </div>
+
+        </div>
+
+        <div class="header-right">
+
+            <div class="datetime">
+                <span id="currentDate">Loading date...</span>
+                <strong id="currentTime">00:00:00</strong>
+            </div>
+
+            <div class="header-tag">
+                <span>●</span> LIVE WEATHER
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- SEARCH SECTION -->
+
+        <section class="search-section">
+
+            <span class="eyebrow">
+                WEATHER INFORMATION MADE SIMPLE
+            </span>
+
+            <h2>
+                Discover the Weather<br>
+                <span>Anywhere in the World.</span>
+            </h2>
+
+            <p>
+                Get real-time weather updates, temperature
+                information and five-day forecasts.
+            </p>
+
+            <form id="form" class="search-form">
+
+                <div class="input-wrapper">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="Enter city name..."
+                        aria-label="Enter city name"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit" id="searchBtn">
+                    Search Weather →
+                </button>
+
+            </form>
+
+            <div id="status" class="status" role="status" aria-live="polite"></div>
+
+        </section>
+
+
+        <!-- CURRENT WEATHER -->
+
+        <section class="current-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">REAL-TIME CONDITIONS</span>
+                    <h2>Current Weather</h2>
+                </div>
+
+                <span class="live-badge">● LIVE UPDATE</span>
+
+            </div>
+
+            <div id="currentWeather" class="current-weather">
+
+                <div class="empty-state">
+
+                    <span class="empty-icon">🌤️</span>
+
+                    <h3>Welcome to Weatherly</h3>
+
+                    <p>
+                        Search for a city to explore its latest
+                        weather conditions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FIVE DAY FORECAST -->
+
+        <section class="forecast-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">WEATHER OUTLOOK</span>
+                    <h2>5-Day Forecast</h2>
+                </div>
+
+                <span class="forecast-label">Next 5 Days</span>
+
+            </div>
+
+            <div id="forecast" class="forecast-grid">
+
+                <div class="empty-forecast">
+                    <span>📅</span>
+                    <p>Your five-day forecast will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">☀ Weatherly</div>
+
+        <p>Making weather information simple and accessible.</p>
+
+        <span>Powered by Open-Meteo API</span>
+
+        <div class="footer-bottom">
+            <p>© 2026 Weatherly. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+</div>
+```
+
+\</body> \</html>
